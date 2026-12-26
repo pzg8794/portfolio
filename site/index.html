@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piter Garcia | Quantum Computing, AI &amp; Inclusive Education</title>
+  <meta name="description" content="Piter Zacari Garcia Bautista studies decision-making under uncertainty. Explore quantum routing experiments, computer science teaching and software projects.">
+  <link rel="canonical" href="https://garciapiterz.com/">
+  <meta property="og:title" content="Piter Garcia | Quantum Computing, AI &amp; Inclusive Education">
+  <meta property="og:description" content="Who receives service when a network cannot serve everyone? Inspect the simulations, data and teaching portfolios behind my work.">
+  <meta property="og:url" content="https://garciapiterz.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/portfolio-v1.css">
+  <link rel="stylesheet" href="/portfolio-navigation.css">
+  <link rel="stylesheet" href="/personal.css">
+</head>
+<body class="project-page portfolio-overview">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="monogram" aria-hidden="true">PG</span><strong>Piter Garcia</strong></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#software">Software</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="name">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="name">Piter Zacari<br><span>Garcia Bautista</span></h1>
+        <p class="lead">I study how learning algorithms allocate scarce resources in quantum networks. I also teach computer science. In both settings, I ask what a performance measure leaves out.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://pzg8794.github.io/quantum-research-exhibit/projects.html">Explore my research</a>
+          <a class="btn" href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/">The Puzzle Plan</a>
+        </div>
+      </div>
+      <section class="hero-visual" aria-labelledby="question">
+        <p class="eyebrow">Quantum routing · Simulated baseline</p>
+        <h2 id="question">Who got a reservation?</h2>
+        <p>Each of four destinations received 128 reservations for 250 requests. Grouping those same requests by how they arrived tells a different story.</p>
+        <div class="measure">
+          <div>Steady arrivals <span>355 of 512</span> <strong>69.3%</strong></div>
+          <meter aria-label="Steady requests served" min="0" max="512" value="355">69.3%</meter>
+        </div>
+        <div class="measure burst">
+          <div>Bursty arrivals <span>157 of 488</span> <strong>32.2%</strong></div>
+          <meter aria-label="Bursty requests served" min="0" max="488" value="157">32.2%</meter>
+        </div>
+        <details>
+          <summary>Compare all four destinations</summary>
+          <table>
+            <caption>Reservations granted / requests received</caption>
+            <thead><tr><th scope="col">Destination</th><th scope="col">Steady</th><th scope="col">Bursty</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">A</th><td>89 / 128</td><td>39 / 122</td></tr>
+              <tr><th scope="row">B</th><td>83 / 128</td><td>45 / 122</td></tr>
+              <tr><th scope="row">C</th><td>95 / 128</td><td>33 / 122</td></tr>
+              <tr><th scope="row">D</th><td>88 / 128</td><td>40 / 122</td></tr>
+            </tbody>
+          </table>
+          <a href="https://pzg8794.github.io/quantum-research-exhibit/data/poster-evidence.json">Inspect the source data (JSON)</a>
+        </details>
+      </section>
+    </div>
+  </section>
+  <section class="section" id="research">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Quantum computing &amp; AI</h2>
+        <p>At Rochester Institute of Technology, I build reproducible experiments to test how routing policies respond to disruptions and incomplete information.</p>
+      </div>
+      <div class="grid3 archive-list">
+        <article class="card">
+          <h3><a href="https://pzg8794.github.io/quantum-research-exhibit/threat-aware-routing.html">Threat-aware routing</a></h3>
+          <p>When links fail, which policy adapts? Compare learning trajectories under matched disruptions in our coauthored simulation study.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://pzg8794.github.io/quantum-research-exhibit/routing.html#evidence">Fairness and access</a></h3>
+          <p>Explore 7,200 simulated outcomes from my capstone. Compare reward with how evenly a policy selects routes, then ask which requests went unserved.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://pzg8794.github.io/quantum-research-exhibit/quantum-kernel.html">Quantum kernel estimation</a></h3>
+          <p>How much can one noisy link tell us about an entire route? I compared five estimators on the same held-out routes, measuring prediction error.</p>
+        </article>
+      </div>
+      <div class="link-band">
+        <div><h3>Research Command Center</h3><p>Trace an experiment from its configuration to the recorded results in a read-only snapshot.</p></div>
+        <a class="btn" href="https://pzg8794.github.io/quantum-research-exhibit/research-command-center.html">Inspect the experiments</a>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="teaching">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Computer science &amp; inclusion</h2>
+        <p>At the University of Rochester, I designed lessons that give students more than one way to show their reasoning. Difficulty navigating an interface can look like difficulty understanding an algorithm.</p>
+      </div>
+      <div class="grid3 archive-list">
+        <article class="card">
+          <h3><a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/cs/">CS and inclusion portfolio</a></h3>
+          <p>Follow the Puzzle Plan from a learning goal to a lesson, the evidence students can produce and the barriers a teacher can remove.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://pzg8794.github.io/Puzzle-Plan-Portfolio-Evidence/ot3/">Digitally rich teaching</a></h3>
+          <p>My OT3 portfolio brings together classroom investigations, teaching materials and reflections on how students use technology.</p>
+        </article>
+        <article class="card">
+          <h3><a href="https://pzg8794.github.io/quantum-research-exhibit/asl.html">ASL gesture recognition</a></h3>
+          <p>For my RIT master’s project, I paired Kinect body tracking with Leap Motion hand data to recognize gestures from two limited sign vocabularies.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="software">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Software &amp; applied research</h2>
+        <p>I document how a system reaches a decision, where its inputs come from and how someone else can check the result.</p>
+      </div>
+      <div class="grid3 archive-list">
+        <article class="card">
+          <h3>Engineering</h3>
+          <a href="https://pzg8794.github.io/Documentation-Portfolio/">Technical documentation</a>
+          <a href="https://pzg8794.github.io/Documentation-Portfolio/quantum-system.html">Quantum experiment pipelines</a>
+          <a href="https://pzg8794.github.io/Documentation-Portfolio/quantum-portal.html">Experiment dashboard</a>
+        </article>
+        <article class="card">
+          <h3>MLADIS</h3>
+          <p>How can people understand, question and correct the records a system uses? Explore one working application of that idea.</p>
+          <a href="https://pzg8794.github.io/Documentation-Portfolio/mladis-system.html">System architecture</a>
+          <a href="https://pzg8794.github.io/Documentation-Portfolio/mladis-portal.html">Operations portal guide</a>
+        </article>
+        <article class="card">
+          <h3>Data and health</h3>
+          <a href="https://pzg8794.github.io/quantum-research-exhibit/rna.html">RNA structure prediction</a>
+          <a href="https://pzg8794.github.io/quantum-research-exhibit/readmission.html">Hospital readmission study</a>
+          <a href="https://pzg8794.github.io/quantum-research-exhibit/equitas.html">EQUITAS framework</a>
+          <a href="https://pzg8794.github.io/quantum-research-exhibit/bioinformatics.html">Clinical AI proposal</a>
+        </article>
+      </div>
+      <div class="link-band">
+        <p>Earlier work includes embedded systems, interface design and classification studies.</p>
+        <a class="btn" href="https://pzg8794.github.io/quantum-research-exhibit/projects.html#archive">Browse the project archive</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div><strong>Piter Zacari Garcia Bautista</strong>Research, teaching and collaboration</div>
+    <nav class="nav" aria-label="Profiles">
+      <a href="https://www.linkedin.com/in/garciapiterz/">Contact me on LinkedIn</a>
+      <a href="https://orcid.org/0009-0008-5129-2820">ORCID</a>
+      <a href="https://www.researchgate.net/profile/Piter-Zacari-Garcia-Bautista">ResearchGate</a>
+      <a href="https://github.com/pzg8794">GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
