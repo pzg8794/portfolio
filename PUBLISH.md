@@ -4,6 +4,8 @@ The public website lives in `site/`. Do not deploy the repository root or upload
 
 ## Release
 
+After changing CSS or the portrait, run `node embed-preview.mjs` to refresh the offline HTML and its exact style security hash. Verify with `node embed-preview.mjs --check`. Keep the editable assets alongside the page.
+
 1. Edit the site and run `node check-site.mjs` (Node 20+). Inspect the page at desktop and phone widths. Verify that the contact link and evidence are still current.
 2. Review the change, commit and push. Check that the remote main commit matches HEAD.
 3. Build the release from that commit with `git archive --format=zip --output=/path/to/new-release.zip HEAD:site` (use a new temporary filename outside the repository). In Cloudflare Pages → garciapiterz → Create deployment, upload that ZIP to production. Alternatively, if already authenticated for this project, use `wrangler pages deploy site --project-name=garciapiterz --branch=main` with a clean checkout. Pushing alone does not publish this direct-upload project.
